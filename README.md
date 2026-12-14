@@ -1,6 +1,6 @@
 ### Hi there! I'm Mateusz 👋
 
-Final-year Computer Science student with a solid foundation in **computer networking** (Cisco CCNA, CyberOps Associate, and IT Technician qualifications) and hands-on experience in **Python development**. I am currently looking for my first commercial role or internship as a **Junior SOC Analyst**, **Junior Network/Security Engineer**, or **Junior Software Engineer**, where I can leverage my networking background and grow into cybersecurity.
+Final-year Computer Science student with a solid foundation in **computer networking** (Cisco CCNA, CyberOps Associate, and IT Technician qualifications) and hands-on experience building applications in **Kotlin** and **Node.js**. I am currently looking for my first commercial role or internship as a **Junior SOC Analyst**, **Junior Network/Security Engineer**, or **Junior Software Engineer**, where I can build on my networking background and grow into cybersecurity.
 
 ---
 
@@ -16,15 +16,17 @@ Final-year Computer Science student with a solid foundation in **computer networ
 
 ### 🛠️ Technical Exposure & Core Areas
 
-* **Networking & Systems:** TCP/IP, Routing & Switching, Linux & Windows Server Administration, Wireshark
-* **Programming & AI:** Python, Computer Vision (YOLO), Git, REST APIs, SQL
-* **Tools & Environments:** Linux, Docker, Bash
+* **Mobile & Application Development:** Kotlin, Jetpack Compose, Material 3, MVVM, Room (SQLite), Node.js, REST APIs
+* **Containers & Networking:** Docker, TCP/IP, Routing & Switching, Linux & Windows Server Administration, Wireshark
+* **Other & Thesis Work:** Python, Computer Vision (YOLO), Git, SQL
 
 ---
 
-### 🎯 Current Focus & Thesis Project
+### 🎯 Current Focus & Projects
 
-* **Engineering Thesis:** Designing and implementing an automated dart scoring system using Computer Vision (**YOLO** object detection model) and a dual-smartphone camera setup for real-time trajectory and score tracking.
+* **Actively Developed Project (`MyGymTracker`):** Offline Android workout and body-measurement tracker built with **Kotlin**, **Jetpack Compose**, and **Room (SQLite)** using MVVM, featuring progress charts, JSON/CSV backups, and multi-language support.
+* **Containerized Web App (`Weather App`):** Weather web application in **Node.js** integrated with the Open-Meteo API and packaged with **Docker** (multi-layer optimization, non-root user, healthcheck).
+* **Engineering Thesis:** Automated dart scoring system using Computer Vision (**YOLO**) and a dual-smartphone camera setup.
 * **Learning Path:** Building practical cybersecurity foundations through hands-on labs (networking, Linux hardening, and SOC fundamentals).
 
 ---
